@@ -47,6 +47,7 @@ RUN npm i canvas
 RUN npm i jsdom
 RUN npm i raf
 RUN npm i @lightningchart/lcjs @lightningchart/lcjs-headless pngjs
+RUN npm i axios
 RUN npm install
 
 # 앱 소스 복사

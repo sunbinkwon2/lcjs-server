@@ -1,1 +1,1 @@
-docker build -t server-lc .
+docker build -t server-lc:1.0.1 .
